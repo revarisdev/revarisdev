@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://github.com/revarisdev.png" width="100" alt="REVARIS">
+  <h1>REVARIS</h1>
+  <p>Independent game and software development.</p>
+</div>
 
-<!--
-**revarisdev/revarisdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an independent developer from Indonesia with an interest in games, software, and the systems behind them.
 
-Here are some ideas to get you started:
+REVARIS is where I share my projects, experiments, and things I learn along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building tools that are useful, exploring new ideas, and making things that others can build upon.
+
+## Currently working on
+
+**AdvancedNPC** — an open-source NPC management plugin for Minecraft Bedrock servers. Built for server owners who want more control over their NPCs without having to write everything from scratch.
+
+The first public release is currently in preparation.
