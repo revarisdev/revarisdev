@@ -4,14 +4,27 @@
   <p>Independent game and software development.</p>
 </div>
 
-I'm an independent developer from Indonesia with an interest in games, software, and the systems behind them.
+I'm an independent developer from Indonesia. My journey started years ago with Minecraft and PocketMine-MP, where I built my own servers, developed custom plugins, and worked on projects for other server owners.
+
+Back then, I did almost everything on a mobile phone. I worked on minigames, custom pets, 3D models, and various gameplay systems. I also sold some of my plugins to other server owners.
+
+After nearly seven years away from development, I'm getting back into it, exploring new technologies and revisiting the things I used to enjoy building.
 
 REVARIS is where I share my projects, experiments, and things I learn along the way.
 
-I enjoy building tools that are useful, exploring new ideas, and making things that others can build upon.
-
 ## Currently working on
 
-**AdvancedNPC** — an open-source NPC management plugin for Minecraft Bedrock servers. Built for server owners who want more control over their NPCs without having to write everything from scratch.
+**AdvancedNPC**
+
+A free and open-source NPC management plugin for Minecraft Bedrock servers, featuring custom models, animations, behaviors, interactive dialogue, and in-game administration.
 
 The first public release is currently in preparation.
+
+## Areas of interest
+
+- Minecraft Bedrock and PocketMine-MP
+- Game design and development
+- Custom 3D assets and animation
+- Gameplay systems
+- Open-source software
+- AI-assisted development
