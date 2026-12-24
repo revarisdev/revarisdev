@@ -27,4 +27,3 @@ The first public release is currently in preparation.
 - Custom 3D assets and animation
 - Gameplay systems
 - Open-source software
-- AI-assisted development
