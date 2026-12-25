@@ -1,12 +1,8 @@
-<div align="center">
+ <div align="center">
   <img src="https://github.com/revarisdev.png" width="100" alt="REVARIS">
   <h1>REVARIS</h1>
   <p>Independent game and software development.</p>
 </div>
-
-REVARIS
-
-Independent game and software development.
 
 I'm an independent developer from Indonesia. My journey started years ago with Minecraft and PocketMine-MP, where I built my own servers, developed custom plugins, and worked on projects for other server owners.
 
@@ -16,23 +12,23 @@ After nearly seven years away from development, I'm getting back into it, explor
 
 REVARIS is where I share my projects, experiments, and things I learn along the way.
 
-Projects
+## Projects
 
-AdvancedNPC
+### AdvancedNPC
 
 A free and open-source NPC management plugin for Minecraft Bedrock servers running Axolotl-PM, featuring custom models, animations, behaviors, interactive dialogue, and in-game administration.
 
 The first public release candidate is now available.
 
-"Repository" (https://github.com/revarisdev/AdvancedNPC) · "Download" (https://github.com/revarisdev/AdvancedNPC/releases) · "Video showcase" (https://youtu.be/LIJ_4_PzBEA)
+[Repository](https://github.com/revarisdev/AdvancedNPC) · [Download](https://github.com/revarisdev/AdvancedNPC/releases) · [Video showcase](https://youtu.be/LIJ_4_PzBEA)
 
-Research & Contributions
+## Research & Contributions
 
 I'm currently exploring the internals of Minecraft Bedrock server engines, investigating bugs, testing gameplay behavior, and contributing findings upstream.
 
-- "Axolotl-PM #105 — Fire has a light level of 0" (https://github.com/axolotl-pm/PocketMine-MP/issues/105) — Bug report supported by source code research and in-game testing against vanilla Minecraft.
+- [Axolotl-PM #105 — Fire has a light level of 0](https://github.com/axolotl-pm/PocketMine-MP/issues/105) — Bug report supported by source code research and in-game testing against vanilla Minecraft.
 
-Areas of interest
+## Areas of interest
 
 - Minecraft Bedrock and PocketMine-MP
 - Game design and development
@@ -41,7 +37,7 @@ Areas of interest
 - Server engine research
 - Open-source software
 
-Contact
+## Contact
 
-- YouTube: "@revarisdev" (https://youtube.com/@revarisdev)
+- YouTube: [@revarisdev](https://youtube.com/@revarisdev)
 - Email: revaris.contact@gmail.com
