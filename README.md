@@ -24,9 +24,7 @@ The first public release candidate is now available.
 
 ## Research & Contributions
 
-I'm currently exploring the internals of Minecraft Bedrock server engines, investigating bugs, testing gameplay behavior, and contributing findings upstream.
-
-- [Axolotl-PM #105 — Fire has a light level of 0](https://github.com/axolotl-pm/PocketMine-MP/issues/105) — Bug report supported by source code research and in-game testing against vanilla Minecraft.
+I explore game and server engine internals, investigate technical issues, validate gameplay behavior, and contribute to open-source projects.
 
 ## Areas of interest
 
