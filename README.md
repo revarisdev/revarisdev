@@ -34,4 +34,4 @@ I explore game and server engine internals, investigate technical issues, valida
 
 - YouTube: [@revarisdev](https://youtube.com/@revarisdev)
 - Email: revaris.contact@gmail.com
-- Discord: `iamrevaris`
+- Discord: [iamrevaris](https://discord.com/users/636176378827505664)
