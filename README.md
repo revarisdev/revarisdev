@@ -23,7 +23,6 @@ I explore game and server engine internals, investigate technical issues, valida
 
 ## Areas of interest
 
-- Minecraft Bedrock and PocketMine-MP
 - Game design and development
 - Custom 3D assets and animation
 - Gameplay systems
